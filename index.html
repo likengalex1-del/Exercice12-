@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice12</title>
+</head>
+<body>
+   <h1>Formulaire d'inscription</h1>
+   <legend>Formulaire d'inscription à remplir soigneusement, le formulaire ne sera pas valide si les questions obligatoires ne sont pas remplit</legend><br>
+   <fieldset><form action="traitement.php" method="POST">
+    <label for="nom">Nom :</label>
+    <input type="text" id="nom" name="nom" required>
+    <label for="prénom">Prénom :</label>
+    <input type="text" id="prénom" name="prénom" required>
+    <P><label for="email">Email :</label>
+    <input type="email" id="email" name="email"required></P>
+    <label for="mot de passe">Mot de Passe</label>
+    <input type="password" id="mot de Passe" name="mot de passe" required>
+    <label for="date">Date de Naissance</label>
+    <input type="date" id="date" name="naissance">
+    <p><label for="sexe">Sexe :</label>
+    <button type="button">Radio</button>
+    <select id="sexe" name="sexe">
+    <option value="">choisir un sexe</option>
+    <option value="homme">Homme</option>
+    <option value="femme">Femme</option>
+    </select>
+    </p>
+     <label for="ville">Ville :</label>
+     <select id="ville" name="Ville" required>
+        <option value="">Choisir une ville</option>
+        <option value="Yaoundé">Yaoundé</option>
+        <option value="douala">Douala</option>
+        <option value="bafoussam">Bafoussam</option>
+        <option value="maroua">Maroua</option>
+        <option value="bertoua">Bertoua</option>
+     </select>
+     <label for="niveau d'étude">Niveau d'Etude :</label>
+     <select id="niveau d'étude" name="Niveau d'Etude" required>
+        <option value="">choisir un Niveau d'Etude</option>
+        <option value="BAC">BAC</option> 
+        <option value="licence">Licence</option>
+        <option value="master">Master</option>
+        <option value="doctorat">Doctorat</option>
+        <input type="checkbox" id="newsletter" name="newsletter">
+       <label for="newsletter">S'abonner à Newsletter :</label>
+       <input type="checkbox" id="conditions" name="conditions">
+       <label for="conditions">Accepter les conditions</label> 
+</form>
+<button type="submit">Envoyer</button>
+
+<button type="reset">Effacer</button>
+    </fieldset> 
+   </body>
+</html>
